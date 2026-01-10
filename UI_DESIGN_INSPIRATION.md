@@ -1,6 +1,6 @@
-# 🎨 Web & UI Design Inspiration – Cheat Sheet
+# 🎨 Web, UI & Mobile Design Inspiration – Cheat Sheet
 
-A curated list of high-quality resources for web design, product UI, UX patterns, design systems, and trend discovery — organized by use case.
+A curated list of high-quality resources for web design, product UI, mobile UX, interaction patterns, and design systems — organized by use case.
 
 ---
 
@@ -34,16 +34,33 @@ A curated list of high-quality resources for web design, product UI, UX patterns
 - **[UI Garage](https://uigarage.net)**  
   UI design patterns and examples for apps and websites.
 
+---
+
+## 📱 Mobile Design Inspiration
+*Best for mobile-first UX, real app flows, and platform-specific patterns*
+
 - **[Mobbin](https://mobbin.com)**  
-  Curated mobile UX patterns from top real-world apps.
+  Real mobile UX patterns and user flows from top iOS and Android apps.
+
+- **[Pttrns](https://pttrns.com)**  
+  Mobile UI patterns for screens, components, and common app interactions.
+
+- **[Screenlane](https://screenlane.com)**  
+  Curated mobile UI patterns from the latest iOS and Android apps.
+
+- **[UX Archive](https://uxarchive.com)**  
+  Historical and modern mobile app user flows across major products.
+
+- **[Mobbin iOS Patterns](https://mobbin.com/browse/ios)**  
+  iOS-specific UI patterns and interactions from real apps.
+
+- **[Mobbin Android Patterns](https://mobbin.com/browse/android)**  
+  Android-specific UI patterns and Material-inspired layouts.
 
 ---
 
 ## 🧩 Component & Pattern-Level Inspiration
 *Best for concrete UI decisions, reusable components, and interaction patterns*
-
-- **[Pttrns](https://pttrns.com)**  
-  Mobile UI patterns for screens, components, and common app flows.
 
 - **[UI Patterns](https://ui-patterns.com)**  
   Common UI/UX patterns explained with examples and best practices.
@@ -80,21 +97,18 @@ A curated list of high-quality resources for web design, product UI, UX patterns
 - **[Pages.xyz](https://www.pages.xyz)**  
   Trend-forward website designs highlighting modern layouts and visuals.
 
-- **[Best Website Gallery](https://bestwebsite.gallery)**  
-  Hand-selected website designs across multiple industries.
-
 ---
 
 ## 🧠 Quick Usage Guide
 
 - **Early inspiration / moodboarding:**  
-  Awwwards, SiteInspire, Land-book, Behance, Godly
+  Awwwards, SiteInspire, Behance, Godly
 
 - **Landing pages & marketing sites:**  
   One Page Love, Lapa Ninja, Minimal Gallery, Pages.xyz
 
-- **Product UI & app flows:**  
-  Mobbin, Pttrns, UI Garage, Collect UI
+- **Mobile UX & app flows:**  
+  Mobbin, Screenlane, Pttrns, UX Archive
 
 - **Animations & micro-interactions:**  
   UI Movement, Little Big Details
